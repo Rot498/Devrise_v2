@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevRise - Projetos</title>
+  <meta name="description" content="Confira os projetos desenvolvidos pela DevRise: sites, sistemas e dashboards.">
+
+  <link rel="stylesheet" href="css/projetos.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <span class="dev">Dev</span><span class="rise">Rise</span>
+  </a>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="index.html#servicos">Serviços</a>
+    <a href="contato.html" class="btn-nav">Contato</a>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Abrir menu">
+    <i class="fas fa-bars"></i>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="section-label">Portfólio</div>
+  <h2>Projetos</h2>
+  <p>Confira alguns trabalhos e projetos que desenvolvi.</p>
+
+  <div class="filtros">
+    <button class="active" data-filter="todos">Todos</button>
+    <button data-filter="web">Sites</button>
+    <button data-filter="sistema">Sistemas</button>
+    <button data-filter="dashboard">Dashboards</button>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="projetos-container">
+
+  <div class="card" data-category="web">
+    <div class="card-img-wrapper">
+      <img src="img/site.png" alt="Site Institucional">
+      <span class="tag web">Web</span>
+    </div>
+    <div class="card-content">
+      <h3>Site Institucional</h3>
+      <p>Site moderno e responsivo para empresas, com design clean e foco em conversão.</p>
+      <div class="card-tech">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+      </div>
+      <button onclick="abrirModal('Site Institucional', 'Projeto completo com HTML, CSS e responsividade total. Layout moderno e otimizado para todos os dispositivos, com animações suaves e alta performance.', 'img/site.png', 'web')">
+        Ver detalhes →
+      </button>
+    </div>
+  </div>
+
+  <div class="card" data-category="dashboard">
+    <div class="card-img-wrapper">
+      <img src="img/dashboard.png" alt="Dashboard de Vendas">
+      <span class="tag dash">Dashboard</span>
+    </div>
+    <div class="card-content">
+      <h3>Dashboard de Vendas</h3>
+      <p>Visualização de dados com Power BI para tomada de decisão estratégica.</p>
+      <div class="card-tech">
+        <span>Power BI</span><span>SQL</span>
+      </div>
+      <button onclick="abrirModal('Dashboard de Vendas', 'Análise de vendas com gráficos interativos e KPIs em tempo real. Painel completo com filtros dinâmicos, comparativos mensais e alertas automáticos.', 'img/dashboard.png', 'dashboard')">
+        Ver detalhes →
+      </button>
+    </div>
+  </div>
+
+  <div class="card" data-category="sistema">
+    <div class="card-img-wrapper">
+      <img src="img/sistema.png" alt="Sistema de Tarefas">
+      <span class="tag sistema">Sistema</span>
+    </div>
+    <div class="card-content">
+      <h3>Sistema de Tarefas</h3>
+      <p>Gerenciamento de tarefas completo com CRUD e painel de produtividade.</p>
+      <div class="card-tech">
+        <span>Java</span><span>SQL</span>
+      </div>
+      <button onclick="abrirModal('Sistema de Tarefas', 'CRUD completo com foco em produtividade e organização. Interface intuitiva para criação, edição e acompanhamento de tarefas com relatórios e métricas.', 'img/sistema.png', 'sistema')">
+        Ver detalhes →
+      </button>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div>
+    <h3>Tem um projeto em mente?</h3>
+    <p>Vamos conversar e transformar sua ideia em realidade.</p>
+  </div>
+  <a href="contato.html">Fale conosco →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="copy">© 2025 DevRise. Todos os direitos reservados.</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <button class="close" onclick="fecharModal()" aria-label="Fechar modal">×</button>
+    <img id="modal-img" src="" alt="">
+    <div class="modal-tag-wrap"><span id="modal-tag" class="tag"></span></div>
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+    <a href="contato.html" class="modal-cta">Quero um projeto assim →</a>
+  </div>
+</div>
+
+<a href="https://wa.me/5511954688500?text=Olá,%20vim%20pelo%20seu%20site%20e%20quero%20um%20orçamento!"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contato via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="js/projetos.js"></script>
+
+</body>
+</html>

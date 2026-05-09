@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><title>Gerar Favicon</title></head>
+<body>
+<canvas id="c" width="64" height="64"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+
+// Fundo roxo degradê
+const grad = ctx.createLinearGradient(0, 0, 64, 64);
+grad.addColorStop(0, '#7c3aed');
+grad.addColorStop(1, '#c084fc');
+ctx.fillStyle = grad;
+ctx.roundRect(0, 0, 64, 64, 14);
+ctx.fill();
+
+// Letra D
+ctx.fillStyle = '#fff';
+ctx.font = 'bold 38px Arial';
+ctx.textAlign = 'center';
+ctx.textBaseline = 'middle';
+ctx.fillText('D', 32, 34);
+
+console.log(c.toDataURL('image/png'));
+</script>
+</body>
+</html>

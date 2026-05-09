@@ -1,0 +1,136 @@
+:root {
+  --nav-height: 80px;
+  --purple: #a855f7;
+  --purple-dark: #7c3aed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+  padding-top: var(--nav-height);
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+
+  backdrop-filter: blur(16px);
+  background: rgba(5, 5, 16, 0.85);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.logo:hover .dev, .logo:hover .rise {
+  opacity: 0.85;
+}
+
+.dev {
+  background: linear-gradient(90deg, #c084fc, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rise {
+  color: #ffffff;
+}
+
+nav a {
+  margin-left: 28px;
+  text-decoration: none;
+  color: #9ca3af;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+nav a:hover, nav a.active {
+  color: #ffffff;
+}
+
+.btn-nav {
+  background: linear-gradient(90deg, #7c3aed, #a855f7) !important;
+  padding: 8px 20px !important;
+  border-radius: 10px;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-nav:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* MOBILE MENU TOGGLE */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 24px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 5, 20, 0.98);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    z-index: 1000;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    font-size: 20px;
+    margin: 0;
+    color: #fff;
+  }
+
+  .btn-nav {
+    padding: 12px 32px !important;
+    border-radius: 12px;
+  }
+}

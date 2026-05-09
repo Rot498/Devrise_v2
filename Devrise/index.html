@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevRise - Soluções Digitais</title>
+  <meta name="description" content="Desenvolvimento de sites modernos, sistemas personalizados e automações que elevam seu projeto ao próximo nível.">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/global.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <span class="dev">Dev</span><span class="rise">Rise</span>
+  </a>
+
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="projetos.html">Projetos</a>
+    <a href="contato.html" class="btn-nav">Contato</a>
+  </nav>
+
+  <button class="menu-toggle" aria-label="Abrir menu">
+    <i class="fas fa-bars"></i>
+  </button>
+</header>
+
+<section class="hero" style="position:relative;">
+  <div class="hero-text" style="position:relative;z-index:1;">
+    <div class="tag-badge">✦ Desenvolvimento & Inovação</div>
+    <h1>
+      Soluções digitais <br>
+      que <span>impulsionam seu negócio</span>
+    </h1>
+
+    <p>
+      Desenvolvimento de sites modernos, sistemas personalizados
+      e automações que elevam seu projeto ao próximo nível.
+    </p>
+
+    <div class="buttons">
+      <a href="contato.html" class="btn-primary">Iniciar projeto →</a>
+      <a href="projetos.html" class="btn-outline">Ver projetos</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <strong data-count="10" data-suffix="+">0+</strong>
+        <span>Projetos entregues</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>100%</strong>
+        <span>Satisfação garantida</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>Rápido</strong>
+        <span>Prazo de entrega</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-img" style="position:relative;z-index:1;">
+    <img src="img/notebook.png" alt="notebook com código">
+  </div>
+
+  <canvas id="hero-particles" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+</section>
+
+<section id="servicos" class="servicos reveal">
+
+  <div class="section-label">O que ofereço</div>
+  <h2>Serviços</h2>
+  <p class="sub">Soluções que ofereço para ajudar seu negócio a crescer.</p>
+
+  <div class="cards">
+
+    <div class="card reveal">
+      <div class="icon">💻</div>
+      <h3>Desenvolvimento Web</h3>
+      <p>Criação de sites modernos, responsivos e otimizados para todos os dispositivos.</p>
+      <a href="projetos.html?filter=web">Saiba mais →</a>
+    </div>
+
+    <div class="card reveal">
+      <div class="icon">🗄️</div>
+      <h3>Sistemas Personalizados</h3>
+      <p>Soluções sob medida para automatizar processos e melhorar resultados.</p>
+      <a href="projetos.html?filter=sistema">Saiba mais →</a>
+    </div>
+
+    <div class="card reveal">
+      <div class="icon">📊</div>
+      <h3>Dashboards</h3>
+      <p>Transformo dados em insights visuais para decisões mais estratégicas.</p>
+      <a href="projetos.html?filter=dashboard">Saiba mais →</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="tech" class="tech reveal">
+
+  <div class="section-label">Stack tecnológico</div>
+  <h2>Tecnologias</h2>
+  <p class="sub">Ferramentas e tecnologias que utilizo nos meus projetos.</p>
+
+  <div class="tech-icons">
+
+    <div class="tech-card reveal">
+      <img src="img/html.png" alt="HTML">
+      <span>HTML5</span>
+    </div>
+
+    <div class="tech-card reveal">
+      <img src="img/css.png" alt="CSS">
+      <span>CSS3</span>
+    </div>
+
+    <div class="tech-card reveal">
+      <img src="img/js.png" alt="JavaScript">
+      <span>JavaScript</span>
+    </div>
+
+    <div class="tech-card reveal">
+      <img src="img/java.png" alt="Java">
+      <span>Java</span>
+    </div>
+
+    <div class="tech-card reveal">
+      <img src="img/sql.png" alt="SQL">
+      <span>SQL</span>
+    </div>
+
+    <div class="tech-card reveal">
+      <img src="img/powerbi.png" alt="Power BI">
+      <span>Power BI</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner reveal">
+  <div class="cta-banner-content">
+    <h2>Pronto para começar seu projeto?</h2>
+    <p>Vamos conversar e transformar sua ideia em realidade digital.</p>
+    <a href="contato.html" class="btn-primary">Fale comigo agora →</a>
+  </div>
+</section>
+
+<footer id="contato" class="footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3 class="logo">
+        <span class="dev">Dev</span><span class="rise">Rise</span>
+      </h3>
+      <p>Transformando ideias em soluções digitais modernas.<br>
+        Desenvolvimento de sites e sistemas sob medida para impulsionar resultados.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Início</a></li>
+        <li><a href="#servicos"><i class="fas fa-cog"></i> Serviços</a></li>
+        <li><a href="projetos.html"><i class="fas fa-folder"></i> Projetos</a></li>
+        <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><i class="fas fa-envelope"></i> devrise777@gmail.com</li>
+        <li><i class="fas fa-phone"></i> (11) 95468-8500</li>
+        <li><i class="fas fa-map-marker-alt"></i> São Paulo, SP</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Redes</h4>
+      <ul>
+        <li>
+          <a href="https://github.com/Rot498" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/robert-oliveira-a7389532a/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/devi.rise/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 DevRise. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/5511954688500?text=Olá,%20vim%20pelo%20seu%20site%20e%20quero%20um%20orçamento!"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contato via WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
